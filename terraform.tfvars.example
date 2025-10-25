@@ -1,0 +1,5 @@
+api_key          = "REPLACE_ME"
+bedrock_model_id = "anthropic.claude-3-haiku-20240307-v1:0"
+region           = "us-east-1"
+# bucket_name    = "optional-custom-name" # only if your code expects it
+
