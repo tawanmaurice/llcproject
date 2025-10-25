@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>PermanentRedirect</Code><Message>The bucket you are attempting to access must be addressed using the specified endpoint. Please send all future requests to this endpoint.</Message><Endpoint>s3.amazonaws.com</Endpoint><Bucket>bedrock-llm-demo-uploads-bb8c44e5</Bucket><RequestId>3KH01HW1E3TDJB6F</RequestId><HostId>5KZUy1nHJ9JndaTy/ZE5uxqce8rCg/SiNqOgd1KszHK97vwSMdrsHXx/PEsrRGYDEVbCn/aiFQdaKg+arQm+WdjZZCTq/2uB8/6KdBCbEs0=</HostId></Error>
